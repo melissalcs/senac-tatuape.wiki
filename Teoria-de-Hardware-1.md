@@ -1,5 +1,5 @@
-**HARDWARE**
-# PEÇAS PARA PC
+## **HARDWARE**
+#  PEÇAS PARA O PC E PROCESSADORES
 ##  Principais componentes
 * Processador (CPU)
 * Placa-mãe
