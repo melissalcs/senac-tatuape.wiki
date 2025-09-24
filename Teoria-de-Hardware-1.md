@@ -74,3 +74,13 @@ Exemplo: Ryzen 5 5600 + Placa-mãe B550
 * AM5 (Ryzen 7000 até 9000)
 
 Exemplo: Ryzen 9 9900X + Placa-mãe X870
+
+# **Cache x Memória RAM**
+##  Cache (dentro do processador)
+* É uma memória muito rápida e próxima da CPU.
+
+* Quanto maior o cache → menor a latência → mais desempenho, principalmente em jogos e tarefas que acessam dados repetidamente.
+🔸 Memória RAM
+Latência menor → responde mais rápido aos pedidos do processador.
+Frequência maior (MHz) → mais velocidade na transferência de dados.
+O ideal é equilíbrio entre frequência e baixa latência.
