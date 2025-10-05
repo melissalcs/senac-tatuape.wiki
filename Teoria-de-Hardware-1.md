@@ -82,5 +82,7 @@ Exemplo: Ryzen 9 9900X + Placa-mãe X870
 * Quanto maior o cache → menor a latência → mais desempenho, principalmente em jogos e tarefas que acessam dados repetidamente.
 🔸 Memória RAM
 Latência menor → responde mais rápido aos pedidos do processador.
+
 Frequência maior (MHz) → mais velocidade na transferência de dados.
+
 O ideal é equilíbrio entre frequência e baixa latência.
