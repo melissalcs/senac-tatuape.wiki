@@ -95,3 +95,21 @@ LGA 1700 pode usar DDR4 ou DDR5, dependendo da placa.
 ### Overclock:
 
 Só é possível em CPUs com final “K” (ex: i5-13600K) e placas série Z.
+
+## VRM nas placas-mãe 
+
+VRM (Voltage Regulator Module) é o módulo regulador de voltagem da placa-mãe.
+
+Ele é responsável por controlar e estabilizar a energia que vai para o processador (CPU) e, às vezes, para a memória.
+**Função principal: **transformar a energia da fonte (12V) em uma tensão estável e segura para o processador (geralmente 1V a 1,5V).
+** Importância:**
+
+Um bom VRM garante desempenho estável, evita aquecimento e queda de energia.
+
+Em overclock, o VRM de qualidade é essencial para não causar travamentos.
+
+**🔹 Dica:**
+
+Placas baratas (como A320 ou H610) têm VRMs simples — bons para uso básico.
+
+Placas intermediárias ou high-end (B550, X670, Z790, etc.) têm VRMs mais robustos, ideais para processadores potentes ou overclock.
