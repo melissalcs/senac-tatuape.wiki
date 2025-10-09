@@ -101,6 +101,7 @@ Só é possível em CPUs com final “K” (ex: i5-13600K) e placas série Z.
 VRM (Voltage Regulator Module) é o módulo regulador de voltagem da placa-mãe.
 
 Ele é responsável por controlar e estabilizar a energia que vai para o processador (CPU) e, às vezes, para a memória.
+
 **Função principal: **transformar a energia da fonte (12V) em uma tensão estável e segura para o processador (geralmente 1V a 1,5V).
 ** Importância:**
 
